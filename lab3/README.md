@@ -1,18 +1,21 @@
-            Як можна запустити проєкт
+#Як можна запустити проєкт
+---
 - Запуск через Make
 
-    make
-    ./app
+make
+---
+./app
 
 - Очищення після збірки
 
-    make clean
+make clean
     
 - Запуск через Docker
 
-    docker build -t cpp-app .
-    docker run --rm cpp-app
+docker build -t cpp-app .
+---
+docker run --rm cpp-app
 
 - Запуск через Docker Compose
 
-    docker compose up --build
+docker compose up --build
